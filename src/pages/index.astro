@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import EditorialImage from '../components/EditorialImage.astro';
-import GiftCardArt from '../components/GiftCardArt.astro';
 import VisitStrip from '../components/VisitStrip.astro';
 import { brands } from '../data/brands';
 import { imagery } from '../data/imagery';
@@ -84,7 +83,9 @@ const collection = [
         <p>Send a voucher by email to spend in the Virginia shop.</p>
         <a class="button button--light" href="/gift-vouchers/">Buy a gift voucher</a>
       </div>
-      <GiftCardArt />
+      <div class="gift-envelope">
+        <EditorialImage image={imagery.giftEnvelope} sizes="(max-width: 599px) 83vw, (max-width: 1320px) 43vw, 520px" />
+      </div>
     </div>
   </section>
 
@@ -92,6 +93,8 @@ const collection = [
 </Base>
 
 <style>
+  .gift-envelope :global(img) { width: 100%; }
+
   .brand-preview {
     margin-block-start: clamp(2.75rem, 5vw, 4.75rem);
     border-block: 1px solid var(--rule);
