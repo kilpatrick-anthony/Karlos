@@ -200,8 +200,9 @@ address { font-style: normal; }
 .gift-card span { font-family: var(--display); font-size: clamp(.9rem, 2vw, 1.4rem); font-style: italic; }
 
 .visit-strip { border-top: 1px solid var(--rule); padding-block: clamp(2.5rem, 5vw, 4.5rem); }
-.visit-strip-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.5rem 3rem; }
+.visit-strip-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 1.5rem 3rem; }
 .visit-strip h2 + p { margin-top: .7rem; color: var(--muted); }
+.visit-strip .actions { margin-top: 1.35rem; }
 
 .site-footer { background: var(--navy-dark); color: var(--paper); padding-block: 3.25rem 1.6rem; }
 .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr .7fr; gap: 2rem; }
@@ -341,7 +342,7 @@ address { font-style: normal; }
 }
 
 @media (max-width: 740px) {
-  .hero, .page-split, .text-page, .voucher-content { grid-template-columns: minmax(0, 1fr); }
+  .hero, .page-split, .text-page, .voucher-content, .visit-strip-inner { grid-template-columns: minmax(0, 1fr); }
   .hero-content { padding: 1.9rem clamp(1.15rem, 5vw, 2.5rem) 1.7rem; }
   .hero h1 { font-size: clamp(2.65rem, 8.1vw, 4.25rem); margin-block: .85rem 1rem; }
   .hero .actions { margin-top: 1.15rem; }

@@ -1,0 +1,20 @@
+---
+import { mapEmbedLink, shop } from '../data/shop';
+---
+<iframe
+  class="shop-map"
+  src={mapEmbedLink}
+  title={`Google Maps location of ${shop.name} in ${shop.town}`}
+  loading="lazy"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen
+></iframe>
+
+<style>
+  .shop-map {
+    display: block;
+    width: 100%;
+    height: clamp(17rem, 37vw, 23rem);
+    border: 1px solid var(--rule);
+  }
+</style>
