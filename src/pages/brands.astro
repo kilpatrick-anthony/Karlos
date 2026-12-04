@@ -25,7 +25,7 @@ import { shop, whatsAppLink } from '../data/shop';
         <p>Seen something you like? Tell us the label, style and size and we’ll check what’s in the Virginia shop.</p>
       </div>
       <div class="actions">
-        <a class="button button--light" href={shop.phoneLink}>Call {shop.phoneLabel}</a>
+        <a class="button" href={shop.phoneLink}>Call {shop.phoneLabel}</a>
         <a class="text-link" href={whatsAppLink}>Message on WhatsApp</a>
       </div>
     </div>
@@ -35,9 +35,7 @@ import { shop, whatsAppLink } from '../data/shop';
 <style>
   .stock-enquiry {
     padding-block: clamp(2.5rem, 5vw, 5rem);
-    border-bottom: 1px solid var(--rule-on-dark);
-    background: var(--navy-dark);
-    color: var(--paper);
+    background: var(--cream);
   }
 
   .stock-enquiry-layout {
@@ -48,7 +46,6 @@ import { shop, whatsAppLink } from '../data/shop';
   }
 
   .stock-enquiry h2 { margin-block-end: .85rem; text-wrap: initial; }
-  .stock-enquiry .text-link:hover { color: #e4cc9f; }
 
   @media (max-width: 740px) {
     .stock-enquiry-layout { grid-template-columns: minmax(0, 1fr); }
