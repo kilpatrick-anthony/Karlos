@@ -9,12 +9,8 @@ interface Props {
 const { priority = false } = Astro.props;
 ---
 {storefront && (
-  <figure class="storefront-photo">
-    <EditorialImage image={storefront} sizes="(max-width: 850px) 92vw, 768px" {priority} />
+  <figure class="storefront-photo page-photo">
+    <EditorialImage image={storefront} sizes="(max-width: 740px) 92vw, (max-width: 1320px) 46vw, 610px" {priority} />
     <figcaption class="image-note">Photograph from <a href={storefront.source}>{storefront.credit}</a>.</figcaption>
   </figure>
 )}
-
-<style>
-  .storefront-photo :global(img) { width: 100%; }
-</style>
