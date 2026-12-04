@@ -4,10 +4,10 @@ import { brands } from '../data/brands';
 <section class="container brand-section" aria-labelledby="brand-grid-heading">
   <h2 id="brand-grid-heading">Labels we carry</h2>
   <ul class="brand-grid" role="list">
-    {brands.map(({ name, description, logo, logoOnDark, website }) => (
+    {brands.map(({ name, description, logo, website }) => (
       <li class="brand-card">
         {logo && (
-          <div class:list={['brand-mark', { 'brand-mark--dark': logoOnDark }]}>
+          <div class="brand-mark">
             <img {...logo} alt="" loading="lazy" />
           </div>
         )}
@@ -50,7 +50,6 @@ import { brands } from '../data/brands';
   }
 
   .brand-mark img { width: min(100%, 13rem); max-height: 4.15rem; object-fit: contain; }
-  .brand-mark--dark { background: var(--ink); }
 
   .brand-copy {
     display: flex;

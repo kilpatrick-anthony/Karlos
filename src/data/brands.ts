@@ -8,7 +8,6 @@ interface Brand {
   name: string;
   description?: string;
   logo?: BrandLogo;
-  logoOnDark?: boolean;
   website?: string;
 }
 
@@ -40,15 +39,13 @@ export const brands: Brand[] = [
   {
     name: 'Douglas',
     description: 'Tailoring for work and special occasions, alongside blazers, trousers and outerwear.',
-    logo: { src: '/assets/brands/douglas.webp', width: 480, height: 65 },
-    logoOnDark: true,
+    logo: { src: '/assets/brands/douglas-on-white.webp', width: 480, height: 65 },
     website: 'https://douglasandgrahame.com/brand/douglas/',
   },
   {
     name: 'Drifter',
     description: 'Casual shirts, knitwear and jackets to wear with jeans or cotton trousers.',
-    logo: { src: '/assets/brands/drifter.webp', width: 369, height: 310 },
-    logoOnDark: true,
+    logo: { src: '/assets/brands/drifter-on-white.webp', width: 369, height: 310 },
     website: 'https://douglasandgrahame.com/brand/dgs-drifter/',
   },
   {
@@ -72,15 +69,13 @@ export const brands: Brand[] = [
   {
     name: 'Marvelis',
     description: 'Business and casual shirts, plus polos and knitwear for everyday wear.',
-    logo: { src: '/assets/brands/marvelis.webp', width: 480, height: 80 },
-    logoOnDark: true,
+    logo: { src: '/assets/brands/marvelis-on-white.webp', width: 480, height: 80 },
     website: 'https://www.marvelis.com/',
   },
   {
     name: 'House of United',
     description: 'Tailored suits and separates for weddings and other occasions.',
-    logo: { src: '/assets/brands/house-of-united.webp', width: 480, height: 93 },
-    logoOnDark: true,
+    logo: { src: '/assets/brands/house-of-united-on-white.webp', width: 480, height: 93 },
     website: 'https://houseofu.ie/product-category/suits/',
   },
   {
