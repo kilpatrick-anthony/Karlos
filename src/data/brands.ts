@@ -49,6 +49,7 @@ export const brands: Brand[] = [
   },
   {
     name: 'Diesel',
-    description: 'Ask about Diesel styles and sizes in our Virginia shop.',
+    description: 'Denim and everyday casualwear, from jeans and polos to knitwear.',
+    collection: { href: 'https://www.diesel.ie/collections/all-mens', label: 'View the men’s collection' },
   },
 ];
