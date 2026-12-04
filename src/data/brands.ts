@@ -77,7 +77,11 @@ export const brands: Brand[] = [
     website: 'https://www.marvelis.com/',
   },
   {
-    name: 'HOU',
+    name: 'House of United',
+    description: 'Tailored suits and separates for weddings and other occasions.',
+    logo: { src: '/assets/brands/house-of-united.webp', width: 480, height: 93 },
+    logoOnDark: true,
+    website: 'https://houseofu.ie/product-category/suits/',
   },
   {
     name: 'McGregor',
