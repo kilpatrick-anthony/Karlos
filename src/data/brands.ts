@@ -18,22 +18,10 @@ interface Brand {
 
 export const brands: Brand[] = [
   {
-    name: 'Suits District',
-    description: 'Boys’ suits for communions and weddings.',
-    logo: { src: '/assets/brands/suits-district.webp', width: 480, height: 232 },
-    collection: { href: 'https://www.suitsdistrict.com/shop/category/boys-suits-3', label: 'View boys’ suits' },
-  },
-  {
     name: 'Remus Uomo',
     description: 'Look here for suits and blazers, or for shirts and knitwear to wear with separates.',
     logo: { src: '/assets/brands/remus-uomo.webp', width: 422, height: 50 },
     collection: { href: 'https://www.remusuomo.com/pages/lookbook', label: 'View the lookbook' },
-  },
-  {
-    name: 'Walker & Hunt',
-    description: 'Shirts, knitwear and overshirts for layering on an ordinary day.',
-    logo: { src: '/assets/brands/walker-hunt.webp', width: 480, height: 60 },
-    collection: { href: 'https://walkerandhunt.com/collections/walker-hunt', label: 'View the collection' },
   },
   {
     name: 'Mish Mash Jeans',
