@@ -69,8 +69,8 @@ const collection = [
       <a class="text-link" href="/brands/">Explore the brands</a>
     </div>
     <ul class="brand-preview-marks" role="list">
-      {brands.map(({ name, logo }) => logo && (
-        <li><img {...logo} alt={name} loading="lazy" /></li>
+      {brands.map(({ name, logo }) => (
+        <li>{logo ? <img {...logo} alt={name} loading="lazy" /> : <span>{name}</span>}</li>
       ))}
     </ul>
   </section>
@@ -114,7 +114,7 @@ const collection = [
 
   .brand-preview-marks {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: .6rem;
     margin: 0;
     padding: 0;
@@ -125,14 +125,19 @@ const collection = [
     display: grid;
     place-items: center;
     min-height: 5.15rem;
-    padding: .85rem clamp(.75rem, 2.7vw, 2rem);
+    padding: .85rem .75rem;
     background: white;
+    font-weight: 750;
+    text-align: center;
   }
 
   .brand-preview-marks img { width: min(100%, 12rem); max-height: 2.6rem; object-fit: contain; }
 
+  @media (max-width: 900px) {
+    .brand-preview-marks { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+
   @media (max-width: 599px) {
     .brand-preview-marks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .brand-preview-marks li:last-child:nth-child(odd) { grid-column: 1 / -1; }
   }
 </style>
