@@ -9,6 +9,9 @@ import brandsMenswear from '../assets/editorial/brands-menswear.webp';
 import weddingInvitation from '../assets/editorial/wedding-invitation.webp';
 import familyOccasion from '../assets/editorial/family-occasion.webp';
 import weddingTie from '../assets/editorial/wedding-tie.webp';
+import weddingLakeside from '../assets/editorial/wedding-lakeside.webp';
+import weddingBurgundySuit from '../assets/editorial/wedding-burgundy-suit.webp';
+import weddingLightSuits from '../assets/editorial/wedding-light-suits.webp';
 import denimBelt from '../assets/editorial/denim-belt.webp';
 import voucherRedemption from '../assets/editorial/voucher-redemption.webp';
 
@@ -24,6 +27,9 @@ export const imagery = {
   weddingInvitation: { src: weddingInvitation, alt: 'A man in a charcoal suit holding an invitation envelope and a burgundy fabric swatch' },
   familyOccasion: { src: familyOccasion, alt: 'A blue blazer, white shirt and brown lace-up shoes laid out on a bench' },
   weddingTie: { src: weddingTie, alt: 'A patterned plum tie and a plain pale grey pocket square worn with a charcoal suit' },
+  weddingLakeside: { src: weddingLakeside, alt: 'Wedding party in dark suits walking along a lakeside path' },
+  weddingBurgundySuit: { src: weddingBurgundySuit, alt: 'A man in a burgundy three-piece suit adjusting his bow tie' },
+  weddingLightSuits: { src: weddingLightSuits, alt: 'Wedding party in light suits and dark ties walking outdoors' },
   denimBelt: { src: denimBelt, alt: 'A brown leather belt threaded through blue jeans beside brown boots' },
   voucherRedemption: { src: voucherRedemption, alt: 'Someone holding a phone at a counter beside a folded navy jumper' },
 };

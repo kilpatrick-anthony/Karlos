@@ -63,6 +63,18 @@ const collection = [
     </div>
   </section>
 
+  <section class="container section-spacing" aria-labelledby="wedding-suits-heading">
+    <div class="wedding-heading">
+      <h2 id="wedding-suits-heading">Wedding suits</h2>
+      <a class="text-link" href="/special-occasions/">View occasionwear</a>
+    </div>
+    <div class="wedding-photos">
+      <EditorialImage image={imagery.weddingLakeside} sizes="(max-width: 740px) 92vw, (max-width: 1320px) 50vw, 680px" />
+      <EditorialImage image={imagery.weddingBurgundySuit} sizes="(max-width: 740px) 45vw, (max-width: 1320px) 22vw, 300px" />
+      <EditorialImage image={imagery.weddingLightSuits} sizes="(max-width: 740px) 45vw, (max-width: 1320px) 22vw, 300px" />
+    </div>
+  </section>
+
   <section class="container brand-preview" aria-labelledby="brand-preview-heading">
     <div class="brand-preview-heading">
       <h2 id="brand-preview-heading">Labels we carry</h2>
@@ -103,7 +115,8 @@ const collection = [
     padding-block: clamp(1.6rem, 4vw, 2.7rem);
   }
 
-  .brand-preview-heading {
+  .brand-preview-heading,
+  .wedding-heading {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
@@ -113,6 +126,14 @@ const collection = [
   }
 
   .brand-preview-heading h2 { font-size: clamp(1.9rem, 3.2vw, 3.15rem); }
+
+  .wedding-photos {
+    display: grid;
+    grid-template-columns: minmax(0, 9fr) repeat(2, minmax(0, 4fr));
+    gap: clamp(.5rem, 1.2vw, 1rem);
+  }
+
+  .wedding-photos :global(img) { width: 100%; }
 
   .brand-preview-marks {
     display: grid;
@@ -138,6 +159,11 @@ const collection = [
 
   @media (max-width: 900px) {
     .brand-preview-marks { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+
+  @media (max-width: 740px) {
+    .wedding-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .wedding-photos :global(img:first-child) { grid-column: 1 / -1; }
   }
 
   @media (max-width: 599px) {
