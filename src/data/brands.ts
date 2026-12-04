@@ -28,8 +28,7 @@ export const brands: Brand[] = [
   {
     name: 'Tom Penn',
     description: 'Smart-casual menswear, including shirts, polos, knitwear and chinos.',
-    logo: { src: '/assets/brands/tom-penn.webp', width: 408, height: 212 },
-    logoOnDark: true,
+    logo: { src: '/assets/brands/tom-penn-wordmark.webp', width: 627, height: 212 },
     website: 'https://www.mcivorshirtmakers.ie/pages/tom-penn',
   },
   {
