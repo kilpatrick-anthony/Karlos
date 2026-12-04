@@ -5,6 +5,7 @@ import accessories from '../assets/editorial/accessories.webp';
 import occasionwearNavySuit from '../assets/editorial/occasionwear-navy-suit.webp';
 import accessoriesNavyTie from '../assets/editorial/accessories-navy-tie.webp';
 import giftEnvelope from '../assets/editorial/gift-envelope.webp';
+import brandsMenswear from '../assets/editorial/brands-menswear.webp';
 
 export const imagery = {
   hero: { src: hero, alt: 'Dark brown suit with a cream shirt and woven tie' },
@@ -13,6 +14,7 @@ export const imagery = {
   accessories: { src: accessories, alt: 'Woven tie, linen pocket square and brown leather belt' },
   occasionwearPage: { src: occasionwearNavySuit, alt: 'Navy three-piece suit with a green tie and cream pocket square' },
   accessoriesPage: { src: accessoriesNavyTie, alt: 'Patterned navy tie and cream pocket square beside a pale blue shirt' },
+  brandsPage: { src: brandsMenswear, alt: 'Folded indigo jeans, an oatmeal jumper and a slate-blue overshirt' },
   giftEnvelope: { src: giftEnvelope, alt: '' },
 };
 

@@ -1,15 +1,19 @@
 ---
 import Base from '../layouts/Base.astro';
 import BrandGrid from '../components/BrandGrid.astro';
+import EditorialImage from '../components/EditorialImage.astro';
+import { imagery } from '../data/imagery';
 import { shop, whatsAppLink } from '../data/shop';
 ---
 <Base title="Brands" description="Explore the labels Karlos Conlon Menswear carries, from Suits District to Walker & Hunt, and ask the Virginia shop about current styles and sizes.">
-  <section class="container brands-intro">
+  <section class="container page-split">
     <div class="page-intro">
       <h1>Our Brands</h1>
       <p class="lede">Browse the labels below for ideas. The links take you to the suppliers’ own collections and lookbooks.</p>
     </div>
-
+    <figure class="page-photo">
+      <EditorialImage image={imagery.brandsPage} sizes="(max-width: 740px) 92vw, (max-width: 1320px) 46vw, 610px" priority />
+    </figure>
   </section>
 
   <BrandGrid />
@@ -29,8 +33,6 @@ import { shop, whatsAppLink } from '../data/shop';
 </Base>
 
 <style>
-  .brands-intro { margin-block-start: clamp(1.45rem, 4.5vw, 4.75rem); }
-
   .stock-enquiry {
     padding-block: clamp(2.5rem, 5vw, 5rem);
     border-bottom: 1px solid var(--rule-on-dark);
