@@ -19,7 +19,7 @@ interface Brand {
 export const brands: Brand[] = [
   {
     name: 'Suits District',
-    description: 'Boys’ suits for communions and weddings. Suits District lists our Virginia shop as a stockist.',
+    description: 'Boys’ suits for communions and weddings.',
     logo: { src: '/assets/brands/suits-district.webp', width: 480, height: 232 },
     collection: { href: 'https://www.suitsdistrict.com/shop/category/boys-suits-3', label: 'View boys’ suits' },
   },
