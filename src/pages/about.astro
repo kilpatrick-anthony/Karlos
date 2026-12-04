@@ -3,37 +3,23 @@ import Base from '../layouts/Base.astro';
 import StorefrontPhoto from '../components/StorefrontPhoto.astro';
 ---
 <Base title="About" description="Meet Karlos Conlon, from Butlersbridge, and find out what brought him to Main Street in Virginia, Co. Cavan.">
-  <section class="container text-page">
-    <div class="page-intro">
-      <p class="eyebrow">About the shop</p>
-      <h1>Meet Karlos</h1>
-      <p class="lede">Karlos Conlon is from Butlersbridge. He spent about a decade working in menswear shops around the region before opening his own on Main Street in Virginia.</p>
-    </div>
+  <section class="container text-page about-page">
+    <h1>Meet Karlos</h1>
     <StorefrontPhoto priority />
-    <div class="text-page-details about-details">
-      <div class="detail-grid">
-        <article>
-          <h2>A shop of his own</h2>
-          <p>When Karlos felt ready to work for himself, he saw an opening in Virginia. He liked the town and thought there was room on Main Street for a menswear shop.</p>
-        </article>
-        <article>
-          <h2>A welcome in Virginia</h2>
-          <p>Karlos was new to the town when he opened. In his 2022 interview with The Anglo-Celt, he spoke about the warm welcome from local people and the support he got from other businesses in Virginia.</p>
-        </article>
-      </div>
-      <section class="wedding-feature" aria-labelledby="wedding-feature-heading">
-        <h2 id="wedding-feature-heading">From Main Street to the wedding day</h2>
-        <p>For Taylor and Colm’s wedding at the Old Rectory Killyman in Co. Tyrone, we supplied the groomsmen’s black suits. Their wedding was featured on One Fab Day, where you can see how the whole wedding party’s look came together.</p>
-        <a class="text-link" href="https://onefabday.com/bridesmaids-in-white-taylor-colm-summer-wedding/">See the wedding feature</a>
-      </section>
-      <div class="actions">
-        <a class="button" href="/contact/">Visit the shop</a>
-      </div>
+    <p class="about-story">Karlos Conlon is from Butlersbridge and spent about a decade working in menswear shops around the region. When he felt ready to work for himself, he saw room for a menswear shop in Virginia and opened his own on Main Street. Virginia was new to him, and he told The Anglo-Celt in 2022 how warmly local people welcomed him and how much support he got from other businesses in town. His shop supplied the groomsmen’s black suits for Taylor and Colm’s wedding at the Old Rectory Killyman in Co. Tyrone. One Fab Day featured their wedding.</p>
+    <div class="actions">
+      <a class="text-link" href="https://onefabday.com/bridesmaids-in-white-taylor-colm-summer-wedding/">See the wedding feature</a>
+      <a class="button" href="/contact/">Visit the shop</a>
     </div>
   </section>
 </Base>
 
 <style>
-  .about-details { grid-column: 1 / -1; }
-  .wedding-feature .text-link { margin-top: .7rem; }
+  .about-page {
+    max-width: 48rem;
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 1.5rem;
+  }
+
+  .about-story { max-width: 65ch; color: var(--muted); }
 </style>
