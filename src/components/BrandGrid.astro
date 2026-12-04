@@ -4,18 +4,18 @@ import { brands } from '../data/brands';
 <section class="container brand-section" aria-labelledby="brand-grid-heading">
   <h2 id="brand-grid-heading">Labels we carry</h2>
   <ul class="brand-grid" role="list">
-    {brands.map(({ name, description, logo, collection }) => (
+    {brands.map(({ name, description, logo, logoOnDark, website }) => (
       <li class="brand-card">
-        <div class="brand-mark">
-          {logo ? <img {...logo} alt="" loading="lazy" /> : <h3>{name}</h3>}
-        </div>
-        {(logo || description || collection) && (
-          <div class="brand-copy">
-            {logo && <h3>{name}</h3>}
-            {description && <p>{description}</p>}
-            {collection && <a class="text-link" href={collection.href} aria-label={collection.label + ' from ' + name}>{collection.label}</a>}
+        {logo && (
+          <div class:list={['brand-mark', { 'brand-mark--dark': logoOnDark }]}>
+            <img {...logo} alt="" loading="lazy" />
           </div>
         )}
+        <div class="brand-copy">
+          <h3>{name}</h3>
+          {description && <p>{description}</p>}
+          {website && <a class="text-link" href={website} aria-label={`Visit website for ${name}`}>Visit website</a>}
+        </div>
       </li>
     ))}
   </ul>
@@ -50,7 +50,7 @@ import { brands } from '../data/brands';
   }
 
   .brand-mark img { width: min(100%, 13rem); max-height: 4.15rem; object-fit: contain; }
-  .brand-mark:only-child { grid-row: 1 / -1; }
+  .brand-mark--dark { background: var(--ink); }
 
   .brand-copy {
     display: flex;
@@ -59,7 +59,15 @@ import { brands } from '../data/brands';
     padding: clamp(.95rem, 1.45vw, 1.25rem);
   }
 
-  .brand-copy h3 { font-size: clamp(1.45rem, 2.2vw, 1.9rem); text-wrap: initial; }
+  .brand-copy:only-child { grid-row: 1 / -1; justify-content: center; }
+
+  .brand-copy h3 {
+    font-family: var(--body);
+    font-size: 1.2rem;
+    font-weight: 750;
+    letter-spacing: normal;
+    line-height: 1.3;
+  }
   .brand-copy p { margin-block: .55rem .75rem; color: var(--muted); }
   .brand-copy .text-link { margin-top: auto; }
 

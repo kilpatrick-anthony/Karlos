@@ -69,8 +69,10 @@ const collection = [
       <a class="text-link" href="/brands/">Explore the brands</a>
     </div>
     <ul class="brand-preview-marks" role="list">
-      {brands.map(({ name, logo }) => (
-        <li>{logo ? <img {...logo} alt={name} loading="lazy" /> : <span>{name}</span>}</li>
+      {brands.map(({ name, logo, logoOnDark }) => (
+        <li class:list={{ 'brand-preview-mark--dark': logoOnDark }}>
+          {logo ? <img {...logo} alt={name} loading="lazy" /> : <span>{name}</span>}
+        </li>
       ))}
     </ul>
   </section>
@@ -132,6 +134,7 @@ const collection = [
   }
 
   .brand-preview-marks img { width: min(100%, 12rem); max-height: 2.6rem; object-fit: contain; }
+  .brand-preview-marks .brand-preview-mark--dark { background: var(--ink); }
 
   @media (max-width: 900px) {
     .brand-preview-marks { grid-template-columns: repeat(4, minmax(0, 1fr)); }
