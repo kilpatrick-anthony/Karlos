@@ -12,8 +12,8 @@ interface BrandLink {
 interface Brand {
   name: string;
   description: string;
-  logo: BrandLogo;
-  collection: BrandLink;
+  logo?: BrandLogo;
+  collection?: BrandLink;
 }
 
 export const brands: Brand[] = [
@@ -46,5 +46,9 @@ export const brands: Brand[] = [
     description: 'British menswear with patterned shirts and detailing on tailored pieces.',
     logo: { src: '/assets/brands/ted-baker.webp', width: 480, height: 114 },
     collection: { href: 'https://www.tedbaker.com/pages/about-ted', label: 'Explore the brand' },
+  },
+  {
+    name: 'Diesel',
+    description: 'Ask about Diesel styles and sizes in our Virginia shop.',
   },
 ];

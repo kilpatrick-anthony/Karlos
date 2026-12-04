@@ -15,18 +15,17 @@ import { brands } from '../data/brands';
     {brands.map(({ name, description, logo, collection }) => (
       <li class="brand-card">
         <div class="brand-mark">
-          <img {...logo} alt="" loading="lazy" />
+          {logo ? <img {...logo} alt="" loading="lazy" /> : <h3>{name}</h3>}
         </div>
         <div class="brand-copy">
-          <h3>{name}</h3>
+          {logo && <h3>{name}</h3>}
           <p>{description}</p>
-          <a class="text-link" href={collection.href} aria-label={collection.label + ' from ' + name}>{collection.label}</a>
+          {collection && <a class="text-link" href={collection.href} aria-label={collection.label + ' from ' + name}>{collection.label}</a>}
         </div>
       </li>
     ))}
   </ul>
   <p class="carousel-status" role="status"></p>
-  <p class="brand-enquiry">We also carry Diesel.</p>
 </section>
 
 <script>
@@ -161,7 +160,6 @@ import { brands } from '../data/brands';
   .brand-copy h3 { font-size: clamp(1.45rem, 2.2vw, 1.9rem); text-wrap: initial; }
   .brand-copy p { margin-block: .55rem .75rem; color: var(--muted); }
   .brand-copy .text-link { margin-top: auto; }
-  .brand-enquiry { margin-top: .8rem; color: var(--muted); }
 
   .carousel-status {
     position: absolute;

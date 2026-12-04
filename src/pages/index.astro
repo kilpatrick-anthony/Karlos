@@ -70,7 +70,7 @@ const collection = [
       <a class="text-link" href="/brands/">Explore the brands</a>
     </div>
     <ul class="brand-preview-marks" role="list">
-      {brands.map(({ name, logo }) => (
+      {brands.map(({ name, logo }) => logo && (
         <li><img {...logo} alt={name} loading="lazy" /></li>
       ))}
     </ul>
