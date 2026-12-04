@@ -263,6 +263,8 @@ address { font-style: normal; }
 
 .range-details { background: var(--cream); padding-block: clamp(2.6rem, 6vw, 5rem); }
 .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem clamp(2.5rem, 6vw, 6rem); margin-bottom: 1.4rem; }
+.detail-photo { margin-bottom: 1.25rem; }
+.detail-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .detail-grid h2, .text-page-details h2, .contact-panel h2, .redemption h2, .checkout h2 { font-size: clamp(1.75rem, 3vw, 2.65rem); text-wrap: initial; }
 .detail-grid p, .text-page-details p, .redemption p { max-width: 47ch; color: var(--muted); margin-top: .7rem; }
 

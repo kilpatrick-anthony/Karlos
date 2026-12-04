@@ -1,7 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
+import EditorialImage from '../components/EditorialImage.astro';
 import GiftCardArt from '../components/GiftCardArt.astro';
 import GiftUp from '../components/GiftUp.astro';
+import { imagery } from '../data/imagery';
 ---
 <Base title="Gift Vouchers" description="Buy a digital Karlos Conlon Menswear gift voucher online to spend in our Virginia, Co. Cavan shop.">
   <section class="container voucher-header">
@@ -17,6 +19,9 @@ import GiftUp from '../components/GiftUp.astro';
   <div class="container voucher-content">
     <GiftUp />
     <aside class="redemption" aria-labelledby="redemption-heading">
+      <figure class="detail-photo">
+        <EditorialImage image={imagery.voucherRedemption} sizes="(max-width: 740px) 82vw, (max-width: 1320px) 32vw, 405px" />
+      </figure>
       <h2 id="redemption-heading">Using your voucher</h2>
       <p>Bring your voucher email to the Virginia shop and show it at the till when you’re ready to spend it.</p>
       <a class="text-link" href="/contact/">Get shop directions</a>

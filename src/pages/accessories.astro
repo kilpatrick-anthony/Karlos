@@ -1,5 +1,6 @@
 ---
 import RangePage from '../layouts/RangePage.astro';
+import EditorialImage from '../components/EditorialImage.astro';
 import { imagery } from '../data/imagery';
 ---
 <RangePage
@@ -11,10 +12,16 @@ import { imagery } from '../data/imagery';
   related={{ href: '/special-occasions/', label: 'Explore occasionwear' }}
 >
   <article>
+    <figure class="detail-photo">
+      <EditorialImage image={imagery.weddingTie} sizes="(max-width: 599px) 92vw, (max-width: 1320px) 44vw, 615px" />
+    </figure>
     <h2>A tie and pocket square for a wedding</h2>
     <p>With a patterned tie, try a plain pocket square in one of the quieter colours from the tie. A white square is a good place to start if you’re wearing a white shirt.</p>
   </article>
   <article>
+    <figure class="detail-photo">
+      <EditorialImage image={imagery.denimBelt} sizes="(max-width: 599px) 92vw, (max-width: 1320px) 44vw, 615px" />
+    </figure>
     <h2>A belt to wear with jeans</h2>
     <p>Bring the jeans and try the belt through the loops. A wider belt can sit well with denim. If you normally wear brown boots with those jeans, try a brown belt alongside them.</p>
   </article>

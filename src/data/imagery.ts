@@ -6,6 +6,11 @@ import occasionwearNavySuit from '../assets/editorial/occasionwear-navy-suit.web
 import accessoriesNavyTie from '../assets/editorial/accessories-navy-tie.webp';
 import giftEnvelope from '../assets/editorial/gift-envelope.webp';
 import brandsMenswear from '../assets/editorial/brands-menswear.webp';
+import weddingInvitation from '../assets/editorial/wedding-invitation.webp';
+import familyOccasion from '../assets/editorial/family-occasion.webp';
+import weddingTie from '../assets/editorial/wedding-tie.webp';
+import denimBelt from '../assets/editorial/denim-belt.webp';
+import voucherRedemption from '../assets/editorial/voucher-redemption.webp';
 
 export const imagery = {
   hero: { src: hero, alt: 'Dark brown suit with a cream shirt and woven tie' },
@@ -16,6 +21,11 @@ export const imagery = {
   accessoriesPage: { src: accessoriesNavyTie, alt: 'Patterned navy tie and cream pocket square beside a pale blue shirt' },
   brandsPage: { src: brandsMenswear, alt: 'Folded indigo jeans, an oatmeal jumper and a slate-blue overshirt' },
   giftEnvelope: { src: giftEnvelope, alt: '' },
+  weddingInvitation: { src: weddingInvitation, alt: 'A man in a charcoal suit holding an invitation envelope and a burgundy fabric swatch' },
+  familyOccasion: { src: familyOccasion, alt: 'A blue blazer, white shirt and brown lace-up shoes laid out on a bench' },
+  weddingTie: { src: weddingTie, alt: 'A patterned plum tie and a plain pale grey pocket square worn with a charcoal suit' },
+  denimBelt: { src: denimBelt, alt: 'A brown leather belt threaded through blue jeans beside brown boots' },
+  voucherRedemption: { src: voucherRedemption, alt: 'Someone holding a phone at a counter beside a folded navy jumper' },
 };
 
 const storefrontSources = import.meta.glob<ImageMetadata>('../assets/storefront.{jpg,jpeg,png,webp}', {
