@@ -6,6 +6,7 @@ export const shop = {
   country: 'IE',
   phoneLabel: '086 386 1740',
   phoneLink: 'tel:+353863861740',
+  email: 'karlosconlonmenswear@gmail.com',
   wordmark: '/assets/brand/karlos-conlon-wordmark.png',
   social: {
     facebook: 'https://www.facebook.com/profile.php?id=100076216964827',
