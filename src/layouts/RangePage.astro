@@ -1,0 +1,42 @@
+---
+import Base from './Base.astro';
+import EditorialImage from '../components/EditorialImage.astro';
+import { shop } from '../data/shop';
+
+interface Props {
+  title: string;
+  description: string;
+  heading: string;
+  intro: string;
+  image: { src: ImageMetadata; alt: string };
+  related: { href: string; label: string };
+}
+const { title, description, heading, intro, image, related } = Astro.props;
+---
+<Base {title} {description}>
+  <section class="container page-split">
+    <div class="page-intro">
+      <p class="eyebrow">{title}</p>
+      <h1>{heading}</h1>
+      <p class="lede">{intro}</p>
+      <div class="actions">
+        <slot name="actions">
+          <a class="button" href={shop.phoneLink}>Call {shop.phoneLabel}</a>
+          <a class="text-link" href="/contact/">Visit the shop</a>
+        </slot>
+      </div>
+    </div>
+    <figure class="page-photo">
+      <EditorialImage {image} sizes="(max-width: 740px) 92vw, (max-width: 1320px) 46vw, 610px" priority />
+    </figure>
+  </section>
+
+  <section class="range-details section-spacing">
+    <div class="container">
+      <div class="detail-grid">
+        <slot />
+      </div>
+      <a class="text-link" href={related.href}>{related.label}</a>
+    </div>
+  </section>
+</Base>

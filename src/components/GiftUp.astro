@@ -1,0 +1,57 @@
+---
+import { shop } from '../data/shop';
+---
+<section class="checkout" aria-labelledby="checkout-heading">
+  <h2 id="checkout-heading">Choose a gift voucher</h2>
+  <p>Choose an amount below and enter the email address for delivery at checkout.</p>
+
+  <div class="checkout-embed" data-state="idle">
+    <p class="checkout-status" role="status"></p>
+    <div class="gift-up-target" data-site-id={shop.giftUp.siteId} data-platform="Other" inert></div>
+    <noscript><p>Enable JavaScript to use the online checkout.</p></noscript>
+  </div>
+
+  <p class="checkout-help">
+    {shop.giftUp.hostedCheckout && <><a href={shop.giftUp.hostedCheckout}>Open Gift Up checkout</a>. </>}
+    Need help with a voucher? <a href={shop.phoneLink}>Call {shop.phoneLabel}</a>.
+  </p>
+</section>
+
+<script is:inline>
+  (() => {
+    const target = document.querySelector('.gift-up-target');
+    const embed = target.closest('.checkout-embed');
+    if (embed.dataset.state !== 'idle') return;
+
+    const status = embed.querySelector('.checkout-status');
+    embed.dataset.state = 'loading';
+    status.textContent = 'Loading checkout…';
+
+    const fail = () => {
+      embed.dataset.state = 'failed';
+      status.textContent = 'The checkout is unavailable right now.';
+    };
+    const timeout = window.setTimeout(fail, 12000);
+
+    window.giftup = window.giftup || function () {
+      (window.giftup.q = window.giftup.q || []).push(arguments);
+    };
+    window.giftup('load', () => {
+      window.clearTimeout(timeout);
+      const frame = target.querySelector('iframe');
+      if (frame && !frame.title) frame.title = 'Gift Up voucher checkout';
+      target.inert = false;
+      embed.dataset.state = 'ready';
+      status.textContent = '';
+    });
+
+    const loader = document.createElement('script');
+    loader.async = true;
+    loader.src = 'https://cdn.yourgift.cards/dist/gift-up.js';
+    loader.addEventListener('error', () => {
+      window.clearTimeout(timeout);
+      fail();
+    });
+    document.head.append(loader);
+  })();
+</script>

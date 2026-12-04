@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import StorefrontPhoto from '../components/StorefrontPhoto.astro';
+import { directionsLink, shop, whatsAppLink } from '../data/shop';
+---
+<Base title="Visit Us" description={`Find ${shop.name} on ${shop.street} in ${shop.town}, ${shop.county}. Get directions or call the shop on ${shop.phoneLabel}.`}>
+  <section class="container text-page contact-page">
+    <div class="page-intro">
+      <p class="eyebrow">Visit us</p>
+      <h1>Find us on Main Street.</h1>
+      <p class="lede">Look for the blue Karlos Conlon Menswear shopfront on Main Street in Virginia.</p>
+    </div>
+    <div>
+      <div class="contact-panel">
+        <h2>{shop.name}</h2>
+        <address>{shop.street}<br />{shop.town}, {shop.county}</address>
+        <div class="actions">
+          <a class="button" href={directionsLink}>Get directions</a>
+          <a class="text-link" href={shop.phoneLink}>Call {shop.phoneLabel}</a>
+          <a class="text-link" href={whatsAppLink}>Message on WhatsApp</a>
+        </div>
+      </div>
+      <StorefrontPhoto />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .contact-panel + :global(.storefront-photo) { margin-top: 1rem; }
+</style>

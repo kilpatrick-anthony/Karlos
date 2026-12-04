@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import StorefrontPhoto from '../components/StorefrontPhoto.astro';
+---
+<Base title="About" description="Meet Karlos Conlon, from Butlersbridge, and find out what brought him to Main Street in Virginia, Co. Cavan.">
+  <section class="container text-page">
+    <div class="page-intro">
+      <p class="eyebrow">About the shop</p>
+      <h1>Meet Karlos</h1>
+      <p class="lede">Karlos Conlon is from Butlersbridge. He spent about a decade working in menswear shops around the region before opening his own on Main Street in Virginia.</p>
+    </div>
+    <StorefrontPhoto priority />
+    <div class="text-page-details about-details">
+      <div class="detail-grid">
+        <article>
+          <h2>A shop of his own</h2>
+          <p>When Karlos felt ready to work for himself, he saw an opening in Virginia. He liked the town and thought there was room on Main Street for a menswear shop.</p>
+        </article>
+        <article>
+          <h2>A welcome in Virginia</h2>
+          <p>Karlos was new to the town when he opened. In his 2022 interview with The Anglo-Celt, he spoke about the warm welcome from local people and the support he got from other businesses in Virginia.</p>
+        </article>
+      </div>
+      <div class="actions">
+        <a class="button" href="/contact/">Visit the shop</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .about-details { grid-column: 1 / -1; }
+</style>

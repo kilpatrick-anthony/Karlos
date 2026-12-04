@@ -1,0 +1,7 @@
+---
+import { shop } from '../data/shop';
+const { footer = false } = Astro.props;
+---
+<a class:list={['wordmark', { 'wordmark--footer': footer }]} href="/" aria-label={shop.name + ' home'}>
+  {shop.wordmark ? <img src={shop.wordmark} alt={shop.name} width="2172" height="393" /> : <span>{shop.name}</span>}
+</a>

@@ -1,0 +1,21 @@
+---
+import RangePage from '../layouts/RangePage.astro';
+import { imagery } from '../data/imagery';
+---
+<RangePage
+  title="Accessories"
+  description="Practical advice from Karlos Conlon Menswear on pairing a tie and pocket square or choosing a belt for jeans."
+  heading="Match the pieces you have."
+  intro="Bring the jacket, shirt or shoes you’re trying to match. It’s easier to judge the colours when you can see them side by side."
+  image={imagery.accessories}
+  related={{ href: '/special-occasions/', label: 'Explore occasionwear' }}
+>
+  <article>
+    <h2>A tie and pocket square for a wedding</h2>
+    <p>With a patterned tie, try a plain pocket square in one of the quieter colours from the tie. A white square is a good place to start if you’re wearing a white shirt.</p>
+  </article>
+  <article>
+    <h2>A belt to wear with jeans</h2>
+    <p>Bring the jeans and try the belt through the loops. A wider belt can sit well with denim. If you normally wear brown boots with those jeans, try a brown belt alongside them.</p>
+  </article>
+</RangePage>

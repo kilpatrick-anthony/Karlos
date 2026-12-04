@@ -1,0 +1,38 @@
+---
+import { navigation } from '../data/shop';
+import Wordmark from './Wordmark.astro';
+const route = Astro.url.pathname;
+const navLinks = navigation.slice(1, -1);
+const visit = navigation[navigation.length - 1];
+---
+<header class="site-header">
+  <div class="container site-header-inner">
+    <Wordmark />
+    <nav class="desktop-nav" aria-label="Main navigation">
+      {navLinks.map(({ href, label }) => <a href={href} aria-current={route === href ? 'page' : undefined}>{label}</a>)}
+      <a class="button button--small button--light" href={visit.href} aria-current={route === visit.href ? 'page' : undefined}>{visit.label}</a>
+    </nav>
+    <details class="mobile-menu">
+      <summary><span class="menu-lines" aria-hidden="true"></span>Menu</summary>
+      <nav aria-label="Main navigation">
+        {navigation.map(({ href, label }) => <a href={href} aria-current={route === href ? 'page' : undefined}>{label}</a>)}
+      </nav>
+    </details>
+  </div>
+</header>
+<script>
+  const menu = document.querySelector<HTMLDetailsElement>('.mobile-menu');
+  if (menu) {
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary')?.focus();
+      }
+    });
+    document.addEventListener('click', (event) => {
+      if (menu.open && event.target instanceof Node && !menu.contains(event.target)) {
+        menu.open = false;
+      }
+    });
+  }
+</script>

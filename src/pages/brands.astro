@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import BrandCarousel from '../components/BrandCarousel.astro';
+import { shop, whatsAppLink } from '../data/shop';
+---
+<Base title="Brands" description="Explore the labels Karlos Conlon Menswear carries, from Suits District to Walker & Hunt, and ask the Virginia shop about current styles and sizes.">
+  <section class="container brands-intro">
+    <div class="page-intro">
+      <h1>Brands at Karlos’s.</h1>
+      <p class="lede">Browse the labels below for ideas. The links take you to the suppliers’ own collections and lookbooks. For stock in Virginia, check with the shop.</p>
+    </div>
+
+  </section>
+
+  <BrandCarousel />
+
+  <section class="stock-enquiry section-spacing" aria-labelledby="stock-enquiry-heading">
+    <div class="container stock-enquiry-layout">
+      <div>
+        <h2 id="stock-enquiry-heading">Check what’s in stock</h2>
+        <p>Seen something you like? Tell us the label, style and size and we’ll check what’s in the Virginia shop.</p>
+      </div>
+      <div class="actions">
+        <a class="button button--light" href={shop.phoneLink}>Call {shop.phoneLabel}</a>
+        <a class="text-link" href={whatsAppLink}>Message on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .brands-intro { margin-block-start: clamp(1.45rem, 4.5vw, 4.75rem); }
+
+  .stock-enquiry {
+    padding-block: clamp(2.5rem, 5vw, 5rem);
+    border-bottom: 1px solid var(--rule-on-dark);
+    background: var(--navy-dark);
+    color: var(--paper);
+  }
+
+  .stock-enquiry-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr);
+    align-items: center;
+    gap: clamp(1.5rem, 5vw, 5rem);
+  }
+
+  .stock-enquiry h2 { margin-block-end: .85rem; text-wrap: initial; }
+  .stock-enquiry .text-link:hover { color: #e4cc9f; }
+
+  @media (max-width: 740px) {
+    .stock-enquiry-layout { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>

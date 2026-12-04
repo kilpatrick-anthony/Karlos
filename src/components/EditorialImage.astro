@@ -1,0 +1,21 @@
+---
+import { Image } from 'astro:assets';
+
+interface Props {
+  image: { src: ImageMetadata; alt: string };
+  sizes: string;
+  priority?: boolean;
+}
+
+const { image, sizes, priority = false } = Astro.props;
+const widths = [360, 560, 800, 1120, 1536].filter((width) => width <= image.src.width);
+---
+<Image
+  src={image.src}
+  alt={image.alt}
+  widths={widths}
+  sizes={sizes}
+  format="webp"
+  quality={80}
+  priority={priority}
+/>
