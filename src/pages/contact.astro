@@ -1,8 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import EditorialImage from '../components/EditorialImage.astro';
-import { mainStreet } from '../data/imagery';
-import { directionsLink, shop, whatsAppLink } from '../data/shop';
+import { directionsLink, mapEmbedLink, shop, whatsAppLink } from '../data/shop';
 ---
 <Base title="Visit Us" description={`Find ${shop.name} on ${shop.street} in ${shop.town}, ${shop.county}. Get directions or call the shop on ${shop.phoneLabel}.`}>
   <section class="container text-page contact-page">
@@ -21,18 +19,24 @@ import { directionsLink, shop, whatsAppLink } from '../data/shop';
           <a class="text-link" href={whatsAppLink}>Message on WhatsApp</a>
         </div>
       </div>
-      <figure class="main-street-photo">
-        <EditorialImage image={mainStreet} sizes="(max-width: 740px) 92vw, (max-width: 1320px) 42vw, 510px" />
-        <figcaption class="image-note">
-          Main Street, Virginia, photographed by <a href={mainStreet.source}>{mainStreet.credit}</a>.
-          <a href={mainStreet.license}>CC BY-SA 2.0</a>. Resized for the web.
-        </figcaption>
-      </figure>
+      <iframe
+        class="shop-map"
+        src={mapEmbedLink}
+        title={`Google Maps location of ${shop.name} in ${shop.town}`}
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
     </div>
   </section>
 </Base>
 
 <style>
-  .main-street-photo { margin-top: 1rem; }
-  .main-street-photo :global(img) { width: 100%; }
+  .shop-map {
+    display: block;
+    width: 100%;
+    height: clamp(17rem, 37vw, 23rem);
+    margin-top: 1rem;
+    border: 1px solid var(--rule);
+  }
 </style>

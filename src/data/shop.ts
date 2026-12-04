@@ -17,8 +17,10 @@ export const shop = {
   },
 };
 
-export const directionsLink = 'https://www.google.com/maps/search/?api=1&query='
-  + encodeURIComponent([shop.name, shop.street, shop.town, shop.county, 'Ireland'].join(', '));
+const mapQuery = encodeURIComponent([shop.name, shop.street, shop.town, shop.county, 'Ireland'].join(', '));
+
+export const directionsLink = `https://www.google.com/maps/search/?api=1&query=${mapQuery}`;
+export const mapEmbedLink = `https://www.google.com/maps?q=${mapQuery}&z=16&output=embed`;
 
 export const whatsAppLink = 'https://wa.me/' + shop.phoneLink.replace(/^tel:\+/, '');
 
