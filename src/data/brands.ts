@@ -84,4 +84,4 @@ export const brands: Brand[] = [
     logo: { src: '/assets/brands/mcgregor.webp', width: 480, height: 95 },
     website: 'https://mcgregornewyork.com/collections',
   },
-];
+].sort((first, second) => first.name.localeCompare(second.name, 'en-IE'));
