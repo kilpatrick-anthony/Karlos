@@ -1,4 +1,5 @@
 import hero from '../assets/editorial/hero.webp';
+import christmasStorefront from '../assets/editorial/christmas-storefront.webp';
 import occasionwear from '../assets/editorial/occasionwear.webp';
 import everyday from '../assets/editorial/everyday.webp';
 import accessories from '../assets/editorial/accessories.webp';
@@ -17,6 +18,7 @@ import voucherRedemption from '../assets/editorial/voucher-redemption.webp';
 
 export const imagery = {
   hero: { src: hero, alt: 'Dark brown suit with a cream shirt and woven tie' },
+  christmasStorefront: { src: christmasStorefront, alt: 'Karlos Conlon Menswear storefront in Virginia, Co. Cavan, with a lit Christmas tree in the window.' },
   occasionwear: { src: occasionwear, alt: 'Textured taupe suit with a brown tie and a buttonhole flower' },
   everyday: { src: everyday, alt: 'Olive overshirt layered over a casual knit' },
   accessories: { src: accessories, alt: 'Woven tie, linen pocket square and brown leather belt' },
