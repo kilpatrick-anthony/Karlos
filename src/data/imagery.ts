@@ -20,7 +20,7 @@ export const imagery = {
   hero: { src: hero, alt: 'Dark brown suit with a cream shirt and woven tie' },
   christmasStorefront: { src: christmasStorefront, alt: 'Karlos Conlon Menswear storefront in Virginia, Co. Cavan, with a lit Christmas tree in the window.' },
   occasionwear: { src: occasionwear, alt: 'Textured taupe suit with a brown tie and a buttonhole flower' },
-  everyday: { src: everyday, alt: 'Olive overshirt layered over a casual knit' },
+  everyday: { src: everyday, alt: 'Two men wearing green and plum collared tops outside Karlos Conlon Menswear.' },
   accessories: { src: accessories, alt: 'Woven tie, linen pocket square and brown leather belt' },
   occasionwearPage: { src: occasionwearNavySuit, alt: 'Navy three-piece suit with a green tie and cream pocket square' },
   accessoriesPage: { src: accessoriesNavyTie, alt: 'Patterned navy tie and cream pocket square beside a pale blue shirt' },

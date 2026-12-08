@@ -165,7 +165,8 @@ address { font-style: normal; }
 .collection-card a { display: block; text-decoration: none; }
 .collection-photo { overflow: hidden; background: var(--cream); }
 .collection-photo img { width: 100%; aspect-ratio: 4 / 4.35; object-fit: cover; transition: transform 250ms ease; }
-.collection-card a:hover img { transform: scale(1.025); }
+.collection-photo--portrait img { object-fit: contain; }
+.collection-card a:hover .collection-photo:not(.collection-photo--portrait) img { transform: scale(1.025); }
 .collection-card a:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 .collection-card h3 { margin-top: 1rem; text-wrap: initial; }
 .collection-card p { color: var(--muted); max-width: 34ch; margin-top: .55rem; }
@@ -363,6 +364,7 @@ address { font-style: normal; }
   .collection-grid, .detail-grid, .gift-feature { grid-template-columns: minmax(0, 1fr); }
   .collection-grid { gap: 1.7rem; }
   .collection-photo img { aspect-ratio: 1.27; object-position: center 42%; }
+  .collection-photo--portrait img { aspect-ratio: auto; }
   .gift-card { width: min(76%, 17rem); }
   .gift-art { padding-block: 1.3rem 1.6rem; }
   .footer-grid { gap: 1.4rem; }

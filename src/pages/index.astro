@@ -17,6 +17,7 @@ const collection = [
     href: '/brands/',
     description: 'Browse the labels behind our jeans, shirts and knitwear.',
     image: imagery.everyday,
+    portrait: true,
   },
   {
     name: 'Accessories',
@@ -50,10 +51,10 @@ const collection = [
       <h2>Explore the range.</h2>
     </div>
     <div class="collection-grid">
-      {collection.map(({ name, href, description, image }) => (
+      {collection.map(({ name, href, description, image, portrait }) => (
         <article class="collection-card">
           <a href={href} aria-labelledby={'range-' + href.split('/')[1]}>
-            <div class="collection-photo">
+            <div class:list={['collection-photo', { 'collection-photo--portrait': portrait }]}>
               <EditorialImage image={image} sizes="(max-width: 599px) 92vw, (max-width: 1320px) 32vw, 410px" />
             </div>
             <h3 id={'range-' + href.split('/')[1]}>{name}</h3>
